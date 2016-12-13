@@ -5,22 +5,25 @@
 
 ## Commands:
 
-# General info:
-Keywords: ["about", "information", "info"], <POKEMON_NAME>
+### General info:
+Keywords: ["about", "information", "info"], _\<POKEMON_NAME\>_
+
 Examples:
 - "Tell me about Ponyta"
 - "Give me some information about Groudon"
 - "Ho-oh info"
 
-# Type:
-Keywords: "type" and <POKEMON_NAME>
+### Type:
+Keywords: "type" and _\<POKEMON_NAME\>_
+
 Examples:
 - "What is the type of Cyndaquil?"
 - "what type is Geodude?"
 - "Sunkern type"
 
-# Evolution:
-Keywords: ["evolution", "evolve into", "pre-evolution", "evolve from"], <POKEMON_NAME>
+### Evolution:
+Keywords: ["evolution", "evolve into", "pre-evolution", "evolve from"], _\<POKEMON_NAME\>_
+
 Examples:
 - "What does Trubbish evolve into?"
 - "What is the evolution of Sandshrew?"
