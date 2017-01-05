@@ -1,11 +1,17 @@
 ## Invoke dexter by saying something like:
-"Ok Google let me talk to pokemon dexter",
-"Ok Google I want to ask pokemon dexter something",
-"Ok Google I have a question for pokemon dexter"
 
-## Commands:
+Google
+- "Ok Google let me talk to pocket dexter"
+- "Ok Google ask pocket dexter _\<COMMAND\>_"
 
-### General info:
+Amazon
+- "Alexa ask dexter _\<COMMAND\>_"
+
+## Commands
+
+### General info
+Info: Get the pokedex entry for this pokemon, it randomly chooses from a list of entries from the different games so you may get a different one each time you ask.
+
 Keywords: ["about", "information", "info"], _\<POKEMON_NAME\>_
 
 Examples:
@@ -13,7 +19,9 @@ Examples:
 - "Give me some information about Groudon"
 - "Ho-oh info"
 
-### Type:
+### Type
+Info: Get the type(s) of a pokemon
+
 Keywords: "type" and _\<POKEMON_NAME\>_
 
 Examples:
@@ -21,12 +29,44 @@ Examples:
 - "what type is Geodude?"
 - "Sunkern type"
 
-### Evolution:
+### Evolution
+Info: Figure out the next evolution or the previous evolution of a pokemon. It also works for pokemon that don't have an evolution or previous evolution.
+
 Keywords: ["evolution", "evolve into", "pre-evolution", "evolve from"], _\<POKEMON_NAME\>_
 
 Examples:
 - "What does Trubbish evolve into?"
 - "What is the evolution of Sandshrew?"
 - "Litwick pre-evolution"
+
+### Size
+Info: Get the height and weight of the pokemon
+
+Keywords: ["size", "big", "tall", "heavy", "weigh"], _\<POKEMON_NAME\>_
+
+Examples:
+- "How big is Swellow?"
+- "How tall is Jolteon?"
+- "How much does Polygon weigh?"
+
+### Type strengths/weakness
+Info: Get move types that are strong or weak against a pokemon or a type of pokemon. Note that this doesn't allow you to ask what types of pokemon a certain type of move is strong against, it only allows you to check what types of moves are strong against a type of pokemon.
+
+Keywords: ["strong against", "good against", "super effective", "weak against", "bad against", "not very effective", "not effective"], _\<POKEMON_NAME\> (optional)_
+
+Examples:
+- "What is good against fire?"
+- "What is strong against Regigigas?"
+- "weak against Dwebble"
+
+### Random
+Info: Get the pokedex entry for a random pokemon.
+
+Keywords: ["random"]
+
+Examples:
+- "random pokemon"
+- "Give me a random pokemon"
+- "random"
 
 More being rolled out, check back here for updates!
