@@ -67,6 +67,14 @@ Keywords: ["random"]
 Examples:
 - "random pokemon"
 - "Give me a random pokemon"
-- "random"
+
+### Help
+Info: Get some examples of the commands supported by dexter
+
+Keywords: ["help"]
+
+Examples:
+- "help"
+- "help me out"
 
 More being rolled out, check back here for updates!
