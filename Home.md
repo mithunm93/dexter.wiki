@@ -62,11 +62,11 @@ Examples:
 ### Random
 Info: Get the pokedex entry for a random pokemon.
 
-Keywords: ["random"]
+Keywords: ["random"], _\<TYPE\> (optional)_
 
 Examples:
 - "random pokemon"
-- "Give me a random pokemon"
+- "Give me a random fire type pokemon"
 
 ### Help
 Info: Get some examples of the commands supported by dexter
