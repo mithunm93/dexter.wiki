@@ -1,8 +1,8 @@
 ## Invoke dexter by saying something like:
 
 Google
-- "Ok Google let me talk to pocket dexter"
-- "Ok Google ask pocket dexter _\<COMMAND\>_"
+- "Ok Google let me talk to the unofficial pokedex"
+- "Ok Google ask the unofficial pokedex _\<COMMAND\>_"
 
 Amazon
 - "Alexa ask dexter _\<COMMAND\>_"
